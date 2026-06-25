@@ -1,10 +1,8 @@
-@import './fonts.css' layer(base); /* for custom fonts */
-
 @import 'tailwindcss';
 
 @theme {
 	--font-*: initial;
-	--font-heading: minion-pro, sans-serif;
+	--font-heading: var(--font-minion-pro), sans-serif;
 	--font-body: proxima-nova, sans-serif;
 
 	--color-brand-primary: #1c1c2f;
